@@ -1,20 +1,10 @@
-# Memory as a Living Loop
+# Memory as a Living Loop (moved)
 
-**Live page:** https://ianpilon.github.io/memory-living-loop/
+> **Part of my memory work:** [Start here](https://ianpilon.github.io/memory/) · [1 · Idea](https://memory-as-construction-site.vercel.app) · [2 · Blueprint](https://ianpilon.github.io/agent-memory-architecture/) · [3 · Build](https://ianpilon.github.io/hermes-foundational-memory/) · [Picture](https://ianpilon.github.io/agent-memory-architecture/living-loop.html) · [Playground](https://ianpilon.github.io/memory-field-notes/)
 
-[![Memory as a Living Loop, the page](screenshot.png)](https://ianpilon.github.io/memory-living-loop/)
+This page now lives in [agent-memory-architecture](https://github.com/ianpilon/agent-memory-architecture), next to the five-layer architecture it explains:
 
-A single-page visual explainer of the substrate model of agent memory: memory not as a store you write to and read back, but as a closed loop that continuously reconstructs a self.
+- **Living loop:** https://ianpilon.github.io/agent-memory-architecture/living-loop.html
+- **Living loop, v2 (reservoirs):** https://ianpilon.github.io/agent-memory-architecture/living-loop-v2.html
 
-The loop runs in four steps:
-
-1. **Encode** — the incoming stream is gated by goals and salience before anything is stored.
-2. **Consolidate** — a background process compresses episodes into a revisable knowledge web.
-3. **Reconstruct** — retrieval regrows a compressed engram in the present context rather than fetching a record.
-4. **Act and return** — action changes the world, the world feeds the stream, and the self re-gates the next pass.
-
-At the center sits the narrative self, an evolving self-model that both shapes memory and is shaped by it.
-
-Companion to the five-layer architecture. Sources: Conway, Damasio, Bruner, Klein & Nichols via Youssef, and Levin.
-
-The whole page is one self-contained `index.html` (inline CSS and SVG, no external assets) with automatic light/dark theming.
+The old addresses (https://ianpilon.github.io/memory-living-loop/ and `index-v2.html`) forward to the new ones. Older versions of both pages are in this repo's history.
