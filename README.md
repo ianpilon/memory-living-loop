@@ -2,6 +2,8 @@
 
 **Live page:** https://ianpilon.github.io/memory-living-loop/
 
+[![Memory as a Living Loop, the page](screenshot.png)](https://ianpilon.github.io/memory-living-loop/)
+
 A single-page visual explainer of the substrate model of agent memory: memory not as a store you write to and read back, but as a closed loop that continuously reconstructs a self.
 
 The loop runs in four steps:
